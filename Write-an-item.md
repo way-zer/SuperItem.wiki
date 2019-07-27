@@ -34,6 +34,11 @@ listen<EntityDamageByEntityEvent>(priority = EventPriority.HIGHEST){e->
     }
 }
 ```
+### @file:ImportClass("SOME_CLASS")
+* you can use it to add other plugin to *compile classpath*
+* In default,the *compile classpath* only has [SuperItem.jar,Bukkit.jar]
+* For one jar,you only need import once
+* See [Mythicmobs_Support.superitem.kts](https://github.com/way-zer/SuperItem/wiki/_new#mythicmobs_supportsuperitemkts) for example
 ## Create with Kotlin (Tradition)
 ```kotlin
     package cf.wayzer.example
