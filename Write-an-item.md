@@ -2,7 +2,11 @@
 ### Most simple example
 Save it as hello.superitem.kts in plugins/Superitem/items
 ```kotlin
-require(ItemInfo(Material.NAME_TAG,"&cHello SuperItem", listOf(”&aWelcome to use SuperItem“,"&a欢迎使用Superitem","&c This Item doesn't have other effect")))
+require(ItemInfo(Material.NAME_TAG,
+    "&cHello SuperItem", 
+    listOf("&aWelcome to use SuperItem",
+        "&a欢迎使用Superitem",
+        "&c This Item doesn't have other effect")))
 ```
 ### More function
 ```kotlin
